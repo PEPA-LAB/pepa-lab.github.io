@@ -1,4 +1,31 @@
 -
+  name: Lola Leveau
+  description: >
+    tes
+  researcher: yes
+  phd: yes
+  teaching: yes
+  current: yes
+  image: peep-leveau.jpeg
+  tags:
+    - ecosystem services
+    - crops
+    - earthworms
+-
+  name: Lucia Nevescanin Moreno 
+  description: >
+    test
+  researcher: yes
+  postdoc : yes
+  current: yes
+  image: peep-nevescanin.jpg
+  tags:
+    - root
+    - wheat
+    - architecture
+    - phenotyping  
+    - cake
+-
   name: Lena Jeannerod
   description: >
     tes
