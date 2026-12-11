@@ -181,21 +181,6 @@
     - aquaporins  
 
 -
-  name: Lucia Nevescanin Moreno 
-  description: >
-    test
-  researcher: yes
-  postdoc : yes
-  current: yes
-  image: peep-nevescanin.jpg
-  tags:
-    - root
-    - wheat
-    - architecture
-    - phenotyping  
-    - cake
-
--
   name: Adrien Heymans (he/him)
   description: >
     Adrien was a PhD student at the UCLouvain. He is deeply interest "in silico" plants and ways to grow a more suistanable  agriculture. Adrien now works as a post-doc researcher at Umeå Plant Science Centre and work on leaf epidermis. We were very sad (but also happy) to see him leave the nest. 
@@ -399,19 +384,7 @@
     - maize
     - evil twin #1
 
--
-  name: Lola Leveau
-  description: >
-    tes
-  researcher: yes
-  phd: yes
-  teaching: yes
-  current: yes
-  image: peep-leveau.jpeg
-  tags:
-    - ecosystem services
-    - crops
-    - earthworms
+
 
 -
   name: Antoine Paris
